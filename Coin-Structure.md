@@ -3,3 +3,5 @@ Coin structures are
 - Rolls
 - Folders
 - Bags
+- Mintsets
+- Firstday
